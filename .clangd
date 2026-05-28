@@ -1,0 +1,21 @@
+CompileFlags:
+  CompilationDatabase: build
+---
+CompileFlags:
+  Add:
+    - -std=c++17
+    - -I/opt/rocm/include
+---
+If:
+  PathMatch:
+    - hip/.*\.hip\.cpp
+CompileFlags:
+  Compiler: /opt/rocm/lib/llvm/bin/clang++
+  Add:
+    - -x
+    - hip
+    - --rocm-path=/opt/rocm
+Diagnostics:
+  MissingIncludes: None
+Completion:
+  HeaderInsertion: Never

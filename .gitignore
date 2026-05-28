@@ -1,0 +1,28 @@
+# Build output
+build/
+*.o
+*.obj
+
+# Generated benchmark results at repo root (committed samples live under doc/)
+/*.csv
+/*.json
+!doc/*.csv
+!doc/*.json
+
+# Compiled binaries at repo root (everything goes under build/)
+/hipbench
+/vectoradd
+
+# Local project metadata (vibe-palace per-cwd config)
+.vibe-palace.toml
+
+# IDE / editor cruft
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS noise
+.DS_Store
+Thumbs.db

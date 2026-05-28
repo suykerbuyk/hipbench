@@ -1,0 +1,27 @@
+{
+  "file_types": {
+    "C++": ["hip", "cuh"]
+  },
+  "languages": {
+    "C++": {
+      "formatter": "language_server",
+      "format_on_save": "off"
+    }
+  },
+  "lsp": {
+    "clangd": {
+      "binary": {
+        "path": "/opt/rocm/lib/llvm/bin/clangd",
+        "arguments": [
+          "--query-driver=/opt/rocm/bin/hipcc,/opt/rocm/lib/llvm/bin/clang++,/usr/bin/clang++",
+          "--background-index",
+          "--header-insertion=never"
+        ],
+        "env": {
+          "ROCM_PATH": "/opt/rocm",
+          "HIP_PATH": "/opt/rocm"
+        }
+      }
+    }
+  }
+}
